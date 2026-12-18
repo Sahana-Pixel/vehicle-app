@@ -1,0 +1,66 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDE & Editor
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+**/build/
+/coverage/
+
+# Symbolication & Obfuscation related
+app.*.symbols
+app.*.map.json
+
+# Android Studio / Gradle / Build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+**/.gradle/
+**/.cxx/
+**/local.properties
+
+# Large binary & package outputs
+*.apk
+*.aab
+*.ipa
+*.app
+*.zip
+*.tar.gz
+
+# Sensitive data, keys & environment files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+**/key.properties
+**/google-services.json
+**/GoogleService-Info.plist
+secrets/
